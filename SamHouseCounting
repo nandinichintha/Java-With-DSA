@@ -1,0 +1,28 @@
+class SamHouseCounting
+{
+    public static voiod main(String agrs[])
+    {
+        int a=5,b=23,s=7,t=17;
+        int[] apples={5,6,-2,12};
+        int[] oranges={-9,-7,8,2};
+
+        int acount=0,ocount=0;
+        for(int i=0;i<apples.length;i++)
+    }
+    {
+        if(a+apple[i]>=s && a+apples[i<=t])
+        {
+            acount++;
+        }
+        int ocount=0,acount=0;
+        for(int i=0;i<oranges.length;i++)
+    }
+    {
+        if(o+oranges[i]>=s && o+oranges[i<=t])
+        {
+            ocount++;
+        }
+        System.out.println("apples: "+acount);
+        System.out.println("oranges: "+ocount);
+    }
+}

@@ -1,0 +1,17 @@
+class MouseAndCat
+{
+    public static void main(String args[])
+    {
+        int Cat_a=12;
+        int Cat_b=3;
+        int Mousec=5;
+
+        int res_a=Math.abs(Cat_a - mouse_c);
+        int res_b=Math.abs(Cat_b - mouse_c);
+        if(res_a < res_b)
+        {
+            System.out.println(x: "Cat a catch the mouse");
+
+        }
+    }
+}
